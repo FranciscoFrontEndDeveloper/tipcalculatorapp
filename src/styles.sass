@@ -1,1 +1,9 @@
-/* You can add global styles to this file, and also import other style files */
+@use 'styles/variables' as *;
+
+// Los estilos globales van aquí (reset, tipografía base, fondo de página).
+// Los tokens de diseño se cargan arriba con @use para poder usarlos en este archivo.
+body
+  background: $Grey200
+  margin: 0 auto
+  width: 100%
+  height: 100vh
