@@ -1,0 +1,26 @@
+@use '../../../styles/variables' as *
+
+:host
+ display: block
+ width: 100%
+
+.calculator
+ display: flex
+ margin: 0 auto
+ max-width: 920px
+ background: $White
+ border-radius: 12px
+ overflow: hidden
+ padding: 20px
+
+.calculator__panel
+ flex: 1
+ padding: 32px
+ color: $Green900
+
+.calculator__panel--input
+ background: $White
+
+.calculator__panel--results
+ background: $Green900
+ color: $White
