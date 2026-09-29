@@ -1,8 +1,46 @@
-<div class="calculator">
+<form class="calculator" [formGroup]="form" (ngSubmit)="$event.preventDefault()">
   <div class="calculator__panel calculator__panel--input">
-    <p>Bill</p>
-    <p>Select Tip %</p>
-    <p>Number of People</p>
+    <label class="calculator__label" for="bill">Bill</label>
+    <input
+      class="calculator__field"
+      id="bill"
+      type="number"
+      inputmode="decimal"
+      placeholder="0"
+      formControlName="bill"
+    />
+
+    <div class="calculator__tip-set" role="group" aria-labelledby="tipLabel">
+      <p class="calculator__label calculator__label--tip" id="tipLabel">Select Tip %</p>
+      @for (tip of tips; track tip) {
+        <button
+          class="calculator__tip"
+          type="button"
+          [class.is-active]="isTipActive(tip)"
+          (click)="selectTip(tip)"
+        >
+          {{ tip }}%
+        </button>
+      }
+      <input
+        class="calculator__field"
+        type="number"
+        inputmode="numeric"
+        placeholder="Custom"
+        formControlName="customTip"
+      />
+    </div>
+
+    <label class="calculator__label" for="people">Number of People</label>
+    <input
+      class="calculator__field"
+      id="people"
+      type="number"
+      inputmode="numeric"
+      min="1"
+      placeholder="0"
+      formControlName="people"
+    />
   </div>
   <div class="calculator__panel calculator__panel--results">
     <p>Tip Amount</p>
@@ -11,4 +49,4 @@
     <p>/ person</p>
     <p>Reset</p>
   </div>
-</div>
+</form>

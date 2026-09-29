@@ -7,7 +7,7 @@
 .calculator
  display: flex
  margin: 0 auto
- max-width: 920px
+ max-width: 720px
  background: $White
  border-radius: 12px
  overflow: hidden
@@ -24,3 +24,62 @@
 .calculator__panel--results
  background: $Green900
  color: $White
+
+.calculator__label
+ display: block
+ margin: 0 0 8px
+ color: $Grey500
+ font-size: 14px
+ letter-spacing: 0.05em
+ text-transform: uppercase
+
+.calculator__label--tip
+ grid-column: 1 / -1
+ margin-bottom: 0
+
+.calculator__field
+ width: 100%
+ border: 2px solid transparent
+ border-radius: 8px
+ background: $Grey50
+ color: $Green900
+ font-family: $FontFamily
+ font-size: $FontSizeInput
+ font-weight: $FontWeight
+ text-align: right
+ transition: border-color 150ms ease-in-out
+
+ &:focus
+  outline: none
+  border-color: $Green400
+
+  &::placeholder
+   color: $Grey400
+   opacity: 1
+
+.calculator__tip-set
+ display: grid
+ grid-template-columns: repeat(3, 1fr)
+ gap: 12px
+ margin: 0 0 24px
+
+.calculator__tip
+ padding: 8px 4px
+ border: none
+ border-radius: 8px
+ background: $Green900
+ color: $White
+ font-family: $FontFamily
+ font-size: 20px
+ font-weight: $FontWeight
+ text-align: center
+ cursor: pointer
+ transition: background-color 150ms ease-in-out, color 150ms ease-in-out
+
+ &:hover
+  background: $Grey200
+  color: $Green900
+
+  &.is-active
+   background: $Green400
+   color: $Green900
