@@ -22,8 +22,11 @@
  background: $White
 
 .calculator__panel--results
+ display: flex
+ flex-direction: column
  background: $Green900
  color: $White
+ border-radius: 10px
 
 .calculator__label
  display: block
@@ -97,3 +100,51 @@
   &.is-active
    background: $Green400
    color: $Green900
+
+.calculator__label--light
+ color: $White
+
+.calculator__result
+ display: flex
+ align-items: center
+ justify-content: space-between
+ gap: 16px
+ margin-bottom: 28px
+
+.calculator__result-info
+ display: flex
+ flex-direction: column
+
+.calculator__result-value
+ font-size: 32px
+ line-height: 1
+ color: $Green400
+
+.calculator__currency
+ font-size: 20px
+ color: $Green400
+
+.calculator__result-note
+ margin: 4px 0 0
+ color: $Grey400
+ font-size: 12px
+
+.calculator__reset
+ width: 100%
+ margin-top: auto
+ padding: 10px
+ border: none
+ border-radius: 6px
+ background: $Green400
+ color: $Green900
+ font-family: $FontFamily
+ font-size: 16px
+ font-weight: $FontWeight
+ text-align: center
+ text-transform: uppercase
+ cursor: pointer
+ transition: background-color 150ms ease-in-out
+
+ &:hover
+  background: $Grey200
+  color: $Green900

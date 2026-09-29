@@ -49,10 +49,22 @@
     </div>
   </div>
   <div class="calculator__panel calculator__panel--results">
-    <p>Tip Amount</p>
-    <p>/ person</p>
-    <p>Total</p>
-    <p>/ person</p>
-    <p>Reset</p>
+    <div class="calculator__result">
+      <div class="calculator__result-info">
+        <p class="calculator__label calculator__label--light">Tip Amount</p>
+        <p class="calculator__result-note">/ person</p>
+      </div>
+      <output class="calculator__result-value"><span class="calculator__currency">$</span>0.00</output>
+    </div>
+
+    <div class="calculator__result">
+      <div class="calculator__result-info">
+        <p class="calculator__label calculator__label--light">Total</p>
+        <p class="calculator__result-note">/ person</p>
+      </div>
+      <output class="calculator__result-value"><span class="calculator__currency">$</span>0.00</output>
+    </div>
+
+    <button class="calculator__reset" type="button">Reset</button>
   </div>
 </form>
