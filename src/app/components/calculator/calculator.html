@@ -54,7 +54,9 @@
         <p class="calculator__label calculator__label--light">Tip Amount</p>
         <p class="calculator__result-note">/ person</p>
       </div>
-      <output class="calculator__result-value"><span class="calculator__currency">$</span>0.00</output>
+      <output class="calculator__result-value"
+        ><span class="calculator__currency">$</span>{{ tipAmountPerPerson | number:'1.2-2'}} </output
+      >
     </div>
 
     <div class="calculator__result">
@@ -62,9 +64,13 @@
         <p class="calculator__label calculator__label--light">Total</p>
         <p class="calculator__result-note">/ person</p>
       </div>
-      <output class="calculator__result-value"><span class="calculator__currency">$</span>0.00</output>
+      <output class="calculator__result-value"
+        ><span class="calculator__currency">$</span>{{ totalPerPerson | number:'1.2-2'}} </output
+      >
     </div>
 
-    <button class="calculator__reset" type="button">Reset</button>
+    <button [disabled]="form.invalid || form.pristine" class="calculator__reset" type="button">
+      Reset
+    </button>
   </div>
 </form>
