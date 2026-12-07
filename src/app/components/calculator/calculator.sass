@@ -144,3 +144,29 @@
    &:hover
       background: $Grey200
       color: $Green900
+
+@media (min-width: $Tablet)
+   .calculator
+      padding: 32px
+      max-width: 640px
+   .calculator__panel--results
+      flex: 1
+   .calculator__tip-set
+      gap: 2rem
+
+@media (min-width: $Desktop)
+   .calculator
+      padding: 32px
+      max-width: 920px
+      min-height: 480px
+      flex-direction: row
+   .calculator__panel--input
+      display: flex
+      flex-direction: column
+      align-self: center
+      gap: 2rem
+   .calculator__panel--results
+      flex: 1
+   .calculator__tip-set
+      grid-template-columns: repeat(3, 1fr)
+      gap: 1rem
