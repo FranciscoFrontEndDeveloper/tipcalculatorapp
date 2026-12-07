@@ -1,150 +1,146 @@
 @use '../../../styles/variables' as *
 
 :host
- display: block
- width: 100%
+   display: block
+   width: 100%
 
 .calculator
- display: flex
- margin: 0 auto
- max-width: 720px
- background: $White
- border-radius: 12px
- overflow: hidden
- padding: 20px
+   display: flex
+   margin: 0 auto
+   max-width: 720px
+   background: $White
+   border-radius: 12px
+   overflow: hidden
+   padding: 20px
+   flex-direction: column
 
 .calculator__panel
- flex: 1
- padding: 32px
- color: $Green900
+   flex: 1
+   padding: 16px
+   color: $Green900
 
 .calculator__panel--input
- background: $White
+   background: $White
 
 .calculator__panel--results
- display: flex
- flex-direction: column
- background: $Green900
- color: $White
- border-radius: 10px
+   display: flex
+   flex-direction: column
+   background: $Green900
+   color: $White
+   border-radius: 10px
 
 .calculator__label
- display: block
- margin: 0 0 8px
- color: $Grey500
- font-size: 14px
- letter-spacing: 0.05em
- text-transform: uppercase
+   display: block
+   margin: 0 0 8px
+   color: $Grey500
+   font-size: 14px
+   letter-spacing: 0.05em
+   text-transform: capitalize
 
 .calculator__label--tip
- grid-column: 1 / -1
- margin-bottom: 0
+   grid-column: 1 / -1
+   margin-bottom: 0
 
 .calculator__field
- width: 100%
- border: 2px solid transparent
- border-radius: 8px
- background: $Grey50
- color: $Green900
- font-family: $FontFamily
- font-size: $FontSizeInput
- font-weight: $FontWeight
- text-align: right
- transition: border-color 150ms ease-in-out
-
- &:focus
-  outline: none
-  border-color: $Green400
-
-  &::placeholder
-   color: $Grey400
-   opacity: 1
+   width: 100%
+   border: 2px solid transparent
+   border-radius: 8px
+   background: $Grey50
+   color: $Green900
+   font-family: $FontFamily
+   font-size: $FontSizeInput
+   font-weight: $FontWeight
+   text-align: right
+   transition: border-color 150ms ease-in-out
+   &:focus
+      outline: none
+      border-color: $Green400
+   &::placeholder
+      color: $Grey400
+      opacity: 1
 
 .calculator__field-wrap
- position: relative
+   position: relative
 
 .calculator__field-icon
- position: absolute
- top: 50%
- left: 16px
- width: 8px
- height: 12px
- transform: translateY(-50%)
- pointer-events: none
+   position: absolute
+   top: 50%
+   left: 16px
+   width: 8px
+   height: 12px
+   transform: translateY(-50%)
+   pointer-events: none
 
 .calculator__field--icon
 
 .calculator__tip-set
- display: grid
- grid-template-columns: repeat(3, 1fr)
- gap: 12px
- margin: 0 0 24px
+   display: grid
+   grid-template-columns: repeat(2, 1fr)
+   gap: 12px
+   margin: 0 0 24px
 
 .calculator__tip
- padding: 8px 4px
- border: none
- border-radius: 8px
- background: $Green900
- color: $White
- font-family: $FontFamily
- font-size: 20px
- font-weight: $FontWeight
- text-align: center
- cursor: pointer
- transition: background-color 150ms ease-in-out, color 150ms ease-in-out
-
- &:hover
-  background: $Grey200
-  color: $Green900
-
-  &.is-active
-   background: $Green400
-   color: $Green900
+   padding: 8px 4px
+   border: none
+   border-radius: 8px
+   background: $Green900
+   color: $White
+   font-family: $FontFamily
+   font-size: $FontSizeInput
+   font-weight: $FontWeight
+   text-align: center
+   cursor: pointer
+   transition: background-color 150ms ease-in-out, color 150ms ease-in-out
+   &:hover
+      background: $Grey200
+      color: $Green900
+   &.is-active
+      background: $Green400
+      color: $Green900
 
 .calculator__label--light
- color: $White
+   color: $White
 
 .calculator__result
- display: flex
- align-items: center
- justify-content: space-between
- gap: 16px
- margin-bottom: 28px
+   display: flex
+   align-items: center
+   justify-content: space-between
+   gap: 16px
+   margin-bottom: 28px
 
 .calculator__result-info
- display: flex
- flex-direction: column
+   display: flex
+   flex-direction: column
 
 .calculator__result-value
- font-size: 32px
- line-height: 1
- color: $Green400
+   font-size: 32px
+   line-height: 1
+   color: $Green400
 
 .calculator__currency
- font-size: 20px
- color: $Green400
+   font-size: 20px
+   color: $Green400
 
 .calculator__result-note
- margin: 4px 0 0
- color: $Grey400
- font-size: 12px
+   margin: 4px 0 0
+   color: $Grey400
+   font-size: 12px
 
 .calculator__reset
- width: 100%
- margin-top: auto
- padding: 10px
- border: none
- border-radius: 6px
- background: $Green400
- color: $Green900
- font-family: $FontFamily
- font-size: 16px
- font-weight: $FontWeight
- text-align: center
- text-transform: uppercase
- cursor: pointer
- transition: background-color 150ms ease-in-out
-
- &:hover
-  background: $Grey200
-  color: $Green900
+   width: 100%
+   margin-top: auto
+   padding: 10px
+   border: none
+   border-radius: 6px
+   background: $Green400
+   color: $Green900
+   font-family: $FontFamily
+   font-size: 16px
+   font-weight: $FontWeight
+   text-align: center
+   text-transform: uppercase
+   cursor: pointer
+   transition: background-color 150ms ease-in-out
+   &:hover
+      background: $Grey200
+      color: $Green900
