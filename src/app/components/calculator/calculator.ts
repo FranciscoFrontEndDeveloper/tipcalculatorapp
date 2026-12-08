@@ -38,11 +38,16 @@ export class Calculator implements OnInit {
     return this.form.controls.tip.value === tip;
   }
 
-  ngOnInit(): void { }
-  
+  ngOnInit(): void {}
+
   calculateTipAndTotal(bill: number, tip: number, people: number): void {
     const totalTip = (bill * tip) / 100;
     this.tipAmountPerPerson = totalTip / people;
     this.totalPerPerson = (bill + totalTip) / people;
+  }
+  formReset(): void {
+    this.form.reset();
+    this.tipAmountPerPerson = 0;
+    this.totalPerPerson = 0;
   }
 }

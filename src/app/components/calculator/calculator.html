@@ -10,6 +10,7 @@
         inputmode="decimal"
         placeholder="0"
         formControlName="bill"
+        
       />
     </div>
 
@@ -69,7 +70,7 @@
       >
     </div>
 
-    <button [disabled]="form.invalid || form.pristine" class="calculator__reset" type="button">
+    <button [disabled]="form.invalid || form.pristine" class="calculator__reset" type="button" (click)="formReset()">
       Reset
     </button>
   </div>

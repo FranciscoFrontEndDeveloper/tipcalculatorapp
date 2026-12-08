@@ -9,7 +9,7 @@
    margin: 0 auto
    max-width: 720px
    background: $White
-   border-radius: 12px
+   border-radius: 30px
    overflow: hidden
    padding: 20px
    flex-direction: column
@@ -56,7 +56,7 @@
       outline: none
       border-color: $Green400
    &::placeholder
-      color: $Grey400
+      color: $Grey500
       opacity: 1
 
 .calculator__field-wrap
@@ -66,8 +66,8 @@
    position: absolute
    top: 50%
    left: 16px
-   width: 8px
-   height: 12px
+   width: 12px
+   height: 16px
    transform: translateY(-50%)
    pointer-events: none
 
@@ -113,12 +113,12 @@
    flex-direction: column
 
 .calculator__result-value
-   font-size: 32px
+   font-size: 42px
    line-height: 1
    color: $Green400
 
 .calculator__currency
-   font-size: 20px
+   font-size: 42px
    color: $Green400
 
 .calculator__result-note
@@ -135,7 +135,7 @@
    background: $Green400
    color: $Green900
    font-family: $FontFamily
-   font-size: 16px
+   font-size: 24px
    font-weight: $FontWeight
    text-align: center
    text-transform: uppercase
@@ -167,6 +167,7 @@
       gap: 2rem
    .calculator__panel--results
       flex: 1
+      padding: 3rem
    .calculator__tip-set
       grid-template-columns: repeat(3, 1fr)
       gap: 1rem
